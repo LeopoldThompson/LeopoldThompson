@@ -14,3 +14,11 @@ auto created at 2026-08-13T00:23:06+08:00
 - Validate required settings on startup and fail fast.
 - Document any new setting next to the code that reads it.
 <!-- /docs:configuration:415d7fbc -->
+
+<!-- docs:faq:a59f26a1 -->
+## FAQ
+
+If something does not work on the first try, start with the checks below.
+
+- The build fails: confirm the required runtime version is installed.
+<!-- /docs:faq:a59f26a1 -->
